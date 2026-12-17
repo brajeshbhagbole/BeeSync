@@ -1,0 +1,115 @@
+/* Readable admin type scale and stronger field contrast. */
+html { font-size: 16px; }
+body { color: #302f2a; font-size: 14px; line-height: 1.55; }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { color: #302f2a; }
+input::placeholder, textarea::placeholder { color: #77736b !important; opacity: 1; }
+input:focus, select:focus, textarea:focus { outline: 2px solid rgba(13, 148, 136, .4); outline-offset: 1px; }
+
+.brand strong { font-size: 20px; }
+.brand span, .nav-caption { font-size: 11px; color: #706b63; }
+.workspace b { font-size: 13px; }
+.workspace small, .connection-card small, .profile small { font-size: 12px; color: #69655e; }
+.nav-item { font-size: 14px; }
+.topbar, .crumb, .live-pill { font-size: 13px; }
+.page-heading h1 { font-size: 29px; }
+.page-heading p { font-size: 14px; color: #625e57; }
+.eyebrow { font-size: 11px; color: #8f4b2b; }
+.panel-head h2 { font-size: 17px; }
+.panel-head p { font-size: 13px; color: #625e57; }
+.button, .text-button { font-size: 13px; }
+.stat-label { font-size: 12px; color: #57534c; }
+.stat-card>small { font-size: 12px; color: #625e57; }
+.apiary-name b, .attention-item b { font-size: 13px; }
+.apiary-name small, .attention-item small, .mini-record small { font-size: 12px; color: #625e57; }
+.hive-count { font-size: 12px; }
+.overview-map-link b { font-size: 13px; }
+.overview-map-link small { font-size: 12px; color: #625e57; }
+.brief-content, .brief-empty p { font-size: 13px; color: #4f4b44; }
+.brief-content small { font-size: 12px; color: #625e57; }
+
+.apiary-count b { font-size: 14px; }
+.apiary-count small { font-size: 12px; color: #625e57; }
+.apiary-search { height: 44px; min-width: 255px; color: #57534c; }
+.apiary-search input, .apiary-filters select { font-size: 14px; color: #302f2a; }
+.apiary-filters select { height: 44px; }
+.apiary-card h3 { font-size: 17px; }
+.apiary-place { min-height: 40px; font-size: 13px; color: #625e57; }
+.apiary-card-facts b { font-size: 14px; }
+.apiary-card-facts small { font-size: 11px; color: #625e57; }
+.apiary-card-foot>span:first-child { font-size: 11px; color: #625e57; }
+.india-chip, .active-site { font-size: 11px; }
+.apiary-empty>b { font-size: 15px; }
+.apiary-empty p { font-size: 13px; color: #625e57; }
+.apiary-modal-head h2 { font-size: 22px; }
+.apiary-modal-head p { font-size: 13px; color: #625e57; }
+.form-eyebrow { font-size: 11px; }
+.field>span { font-size: 13px; color: #38362f; }
+.field input, .field select { height: 44px; padding-inline: 12px; font: 14px Inter, sans-serif; color: #302f2a; }
+.field input::placeholder { color: #77736b; }
+.gps-heading b { font-size: 13px; }
+.gps-heading small, .boundary-details small { font-size: 11px; color: #625e57; }
+.boundary-details summary { font-size: 13px; }
+.boundary-details textarea { min-height: 88px; font-size: 13px; }
+.form-error { font-size: 13px; }
+
+.select-wrap select, .filter-control select { min-height: 40px; font-size: 13px; color: #302f2a; }
+.map-filter-group .select-wrap { min-height: 42px; }
+.map-legend span { font-size: 11px; color: #38362f; }
+.map-footer { font-size: 11px; color: #625e57; }
+.site-stats b { font-size: 19px; }
+.site-stats small { font-size: 11px; color: #57534c; }
+.coordinates span { font-size: 11px; color: #625e57; }
+.coordinates b { font-size: 13px; }
+.coordinates small { font-size: 12px; color: #625e57; }
+.timeline-row b { font-size: 12px; }
+.timeline-row small { font-size: 11px; color: #625e57; }
+.layer-row b { font-size: 13px; }
+.layer-row small { font-size: 11px; color: #625e57; }
+
+.ledger-toolbar { align-items: center; flex-wrap: wrap; gap: 12px; }
+.filter-title { font-size: 13px; color: #45423c; }
+.filter-control label { font-size: 11px; color: #57534c; }
+.filter-control select { height: 42px; min-width: 130px; padding-inline: 10px; font-size: 13px; }
+.search-box { height: 42px; }
+.search-box input { font-size: 14px; color: #302f2a; }
+.search-box input::placeholder { color: #77736b; }
+.ledger-refresh { min-width: 42px; min-height: 42px; }
+thead th { padding: 11px 12px; font-size: 11px; color: #57534c; }
+tbody td { padding: 12px; font-size: 12px; color: #45423c; }
+.table-foot { font-size: 11px; color: #625e57; }
+.sub-id { font-size: 10px; color: #625e57; }
+.flag-chip { font-size: 10px; }
+.activity-record>span { font-size: 12px; }
+.activity-record b { font-size: 10px; color: #625e57; }
+.empty-state>b { font-size: 14px; }
+.empty-state p { font-size: 12px; color: #625e57; }
+.conflict-meta { font-size: 11px; color: #57534c; }
+.conflict-title h3 { font-size: 14px; }
+.status-pill { font-size: 10px; }
+.value-card>span { font-size: 10px; color: #57534c; }
+.value-entry small { font-size: 11px; color: #57534c; }
+.value-entry b { font-size: 12px; }
+.custom-merge label, .custom-merge label small { font-size: 12px; color: #45423c; }
+.custom-merge textarea { min-height: 58px; font-size: 12px; }
+.info-strip { font-size: 12px; color: #45423c; }
+.queue-summary b { font-size: 13px; }
+.queue-summary small { font-size: 11px; color: #625e57; }
+.footer { font-size: 11px; color: #625e57; }
+.toast { font-size: 13px; }
+.map-legend { top: auto; right: auto; bottom: 10px; left: 10px; gap: 5px 9px; padding: 6px 8px; }
+.map-legend span { gap: 5px; font-size: 10px; }
+.map-legend svg { width: 13px; height: 13px; }
+.legend-transfer { display: inline-block; width: 14px; border-top: 2px dashed #c45c32; }
+
+@media (max-width: 760px) {
+  .page-heading h1 { font-size: 25px; }
+  .page-heading p { font-size: 13px; }
+  .apiary-search, .apiary-filters select { min-height: 44px; }
+  .apiary-filters select { width: 100%; }
+  .map-legend { top: auto; bottom: 8px; left: 8px; max-width: calc(100% - 16px); gap: 5px 8px; padding: 5px 7px; }
+  .map-legend span { font-size: 10px; }
+  .ledger-toolbar .filter-control { min-width: calc(50% - 8px); }
+  .ledger-toolbar .filter-control select { width: 100%; }
+  tbody td { font-size: 12px; }
+}
